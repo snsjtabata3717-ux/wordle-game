@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(python --version 2>&1)",
+      "Bash(which python3 *)",
+      "Bash(python3 -c \"import sys; print\\(sys.version\\)\")",
+      "Bash(gh auth *)",
+      "PowerShell(winget install --id GitHub.cli)",
+      "PowerShell($env:PATH = $env:PATH + \";C:\\\\Program Files\\\\GitHub CLI\"; gh --version)"
+    ]
+  }
+}
